@@ -1,2 +1,2 @@
-def divide_numbers(x,y):
-    return x/y
+def divide_numbers(y,z):
+    return y/z
