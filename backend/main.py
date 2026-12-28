@@ -8,7 +8,6 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from database.mongodb import init_db
-from database.seeder import seed_initial_data
 from routes.api import router as api_router
 
 # Setup logs
@@ -44,8 +43,6 @@ async def startup_event():
     logger.info("Starting PulseReview AI Backend...")
     # Initialize DB (which connects or falls back to JSON mock db)
     init_db()
-    # Seed mock data if database is empty
-    await seed_initial_data()
     logger.info("Startup sequence complete.")
 
 @app.get("/")

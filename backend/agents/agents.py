@@ -190,7 +190,7 @@ async def query_gemini(prompt: str) -> str:
         raise Exception("Gemini model not initialized")
     
     # Use Gemini 1.5 Flash as recommended in TRD
-    model = genai.GenerativeModel('gemini-1.5-flash')
+    model = genai.GenerativeModel('gemini-3.5-flash-lite')
     response = model.generate_content(
         prompt,
         generation_config={"response_mime_type": "application/json"}
